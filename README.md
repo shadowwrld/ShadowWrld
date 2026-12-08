@@ -31,34 +31,26 @@
 
 ## ⌛ About
 
-<table>
-<tr>
-<td width="60%" valign="top">
-
 ```js
 const shadowwrld = {
-  alias:   "11:11 # العظمة",
-  role:    "Full-Stack JavaScript Developer",
-  focus:   ["WhatsApp Bots", "Session Generators",
-            "Automation", "Android Apps"],
-  mindset: "Built in silence. No noise, just vision.",
-  learning: ["TypeScript", "System Design", "Cloud"],
-  openTo:  ["Collabs", "Open-source", "Freelance"],
+  alias: "11:11 # العظمة",
+  role: "JS Developer",
+  focus: [
+    "WhatsApp Bots",
+    "Automation",
+    "Android Apps",
+  ],
+  vibe: "No noise, just vision",
+  next: "TypeScript + Cloud",
+  openTo: "Collabs, Freelance",
 };
 ```
-
-</td>
-<td width="40%" valign="top">
 
 - 🔭 Building **WhatsApp automation tools**
 - ⚡ Clean, fast & scalable code
 - 🌱 Always learning, always shipping
 - 🤝 Open to collaborations
 - ⌛ Best ideas come at **11:11**
-
-</td>
-</tr>
-</table>
 
 <details>
 <summary><b>🧠 More about me (click to expand)</b></summary>
@@ -138,10 +130,6 @@ Android      ██████████░░░░░░░░░░░░ 
 <br/>
 
 <img src="https://streak-stats.demolab.com/?user=shadowwrld&theme=github-dark-blue&hide_border=true&ring=ff7b72&fire=ff7b72&currStreakLabel=ff7b72" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shadowwrld&bg_color=0d1117&color=ff7b72&line=ff7b72&point=ffffff&area=true&hide_border=true" width="100%" />
 
 </div>
 
