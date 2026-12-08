@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/shadowwrld/shadowwrld/main/assets/header.svg" alt="11:11 # العظمة" width="100%" />
+<img src="header.svg" alt="11:11 # العظمة" width="100%" />
 
 <a href="https://github.com/shadowwrld">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FF7B72&center=true&vCenter=true&width=640&height=50&lines=Lost+in+my+own+world.;JavaScript+%7C+Node.js+Developer;I+build+bots%2C+tools+%26+automation;No+noise%2C+just+vision." alt="Typing animation" />
@@ -17,14 +17,14 @@
 
 **[About](#-about)** &nbsp;•&nbsp; **[Stack](#-tech-stack)** &nbsp;•&nbsp; **[Projects](#-featured-projects)** &nbsp;•&nbsp; **[Stats](#-github-stats)** &nbsp;•&nbsp; **[Contact](#-lets-connect)**
 
-<img src="https://raw.githubusercontent.com/shadowwrld/shadowwrld/main/assets/divider.svg" width="100%" height="6" />
+<img src="divider.svg" width="100%" height="6" />
 
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shadowwrld/shadowwrld/main/assets/terminal.svg" alt="terminal" width="85%" />
+  <img src="terminal.svg" alt="terminal" width="85%" />
 </div>
 
 <br/>
@@ -174,7 +174,7 @@ Android      ██████████░░░░░░░░░░░░ 
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/shadowwrld/shadowwrld/main/assets/divider.svg" width="100%" height="6" />
+<img src="divider.svg" width="100%" height="6" />
 
 <br/>
 
