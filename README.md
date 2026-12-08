@@ -102,21 +102,17 @@ Android      ██████████░░░░░░░░░░░░ 
 
 ## 🚀 Featured Projects
 
-<div align="center">
+🔑 **[SHADOW-XMD-SESSION](https://github.com/shadowwrld/SHADOW-XMD-SESSION)**
+<br/>Shadow Session ID generator
+<br/>`JavaScript` `Node.js`
 
-<a href="https://github.com/shadowwrld/SHADOW-XMD-SESSION">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=shadowwrld&repo=SHADOW-XMD-SESSION&theme=github_dark&hide_border=true&title_color=ff7b72&icon_color=ff7b72&bg_color=0d1117" />
-</a>
+🤖 **[Project name](#)**
+<br/>Short description
+<br/>`Tech` `Tech`
 
-<!-- Add more cards: duplicate the block above and change the repo name -->
-
-</div>
-
-| Project | What it does | Stack |
-|:--|:--|:--|
-| 🔑 **[SHADOW-XMD-SESSION](https://github.com/shadowwrld/SHADOW-XMD-SESSION)** | Shadow Session ID generator | `JavaScript` `Node.js` |
-| 🤖 **[Project name](#)** | Short description | `Tech` `Tech` |
-| 📱 **[Project name](#)** | Short description | `Tech` `Tech` |
+📱 **[Project name](#)**
+<br/>Short description
+<br/>`Tech` `Tech`
 
 <br/>
 
@@ -124,10 +120,12 @@ Android      ██████████░░░░░░░░░░░░ 
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=shadowwrld&show_icons=true&theme=github_dark&hide_border=true&title_color=ff7b72&icon_color=ff7b72&text_color=c9d1d9&bg_color=0d1117&count_private=true" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shadowwrld&layout=compact&theme=github_dark&hide_border=true&title_color=ff7b72&text_color=c9d1d9&bg_color=0d1117" />
+<img src="https://img.shields.io/github/followers/shadowwrld?label=Followers&style=for-the-badge&logo=github&color=ff7b72&labelColor=0d1117" />
+<img src="https://img.shields.io/github/stars/shadowwrld/SHADOW-XMD-SESSION?label=Stars&style=for-the-badge&logo=github&color=ff7b72&labelColor=0d1117" />
+<img src="https://img.shields.io/github/forks/shadowwrld/SHADOW-XMD-SESSION?label=Forks&style=for-the-badge&logo=github&color=79c0ff&labelColor=0d1117" />
+<img src="https://img.shields.io/github/languages/top/shadowwrld/SHADOW-XMD-SESSION?label=Top%20language&style=for-the-badge&color=f7df1e&labelColor=0d1117" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com/?user=shadowwrld&theme=github-dark-blue&hide_border=true&ring=ff7b72&fire=ff7b72&currStreakLabel=ff7b72" />
 
@@ -148,9 +146,9 @@ Android      ██████████░░░░░░░░░░░░ 
 <div align="center">
 
 <a href="https://github.com/shadowwrld"><img src="https://img.shields.io/badge/GitHub-shadowwrld-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://t.me/ciderror"><img src="https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-<a href="https://wa.me/22507017807"><img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-<a href="cidshadow170@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://t.me/YOUR_USERNAME"><img src="https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="https://wa.me/YOUR_NUMBER"><img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+<a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
 
@@ -164,6 +162,6 @@ Android      ██████████░░░░░░░░░░░░ 
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff7b72,50:1f2937,100:0d1117&height=110&section=footer" width="100%" />
+<img src="divider.svg" width="100%" height="6" />
 
 </div>
